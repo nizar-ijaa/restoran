@@ -1,0 +1,2 @@
+﻿src/views/Menu.vue(13,53): error TS2322: Type 'string' is not assignable to type 'boolean | undefined'.
+src/views/Menu.vue(19,96): error TS2322: Type 'string' is not assignable to type 'boolean | undefined'.
